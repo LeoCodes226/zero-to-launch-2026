@@ -1,0 +1,6 @@
+{
+  "name": "BidAtlas AI",
+  "description": "From Opportunity to Submission. With Confidence. Global proposal intelligence operating system for grants, RFPs, tenders, and commercial bids.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
